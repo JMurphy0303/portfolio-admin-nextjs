@@ -5,8 +5,10 @@ import { InsertOneResult } from "mongodb";
 import sanitizeHtml from "sanitize-html";
 
 // MongoDB database connectivity constants
-const URL:string = "mongodb://mongo:27017";
-const DB_NAME:string = "dbPortfolio";
+// const URL:string = "mongodb://mongo:27017";
+const URL:any = process.env.MONGO_URL;
+
+const DB_NAME:string = "dbportfolio";
 const COLLECTION_NAME:string = "samplesCollection";
 
 export async function getSamples() {
