@@ -6,7 +6,7 @@ import sanitizeHtml from "sanitize-html";
 
 // MongoDB database connectivity constants
 // const URL:string = "mongodb://mongo:27017";
-const URL:any = process.env.MONGO_URL;
+const URL:string = process.env.MONGO_URL!;
 
 const DB_NAME:string = "dbportfolio";
 const COLLECTION_NAME:string = "samplesCollection";
