@@ -4,6 +4,7 @@ import { Sample } from "./samples.model";
 import { InsertOneResult } from "mongodb";
 import sanitizeHtml from "sanitize-html";
 
+
 // MongoDB database connectivity constants
 // const URL:string = "mongodb://mongo:27017";
 const URL:string = process.env.MONGO_URL!;
